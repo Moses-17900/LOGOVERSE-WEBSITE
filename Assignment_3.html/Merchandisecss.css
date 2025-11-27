@@ -1,0 +1,145 @@
+section{
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.section_1{
+    background-image: url(IMG/4aff0e1b31010290311a1037e52a89ee.jpg);
+    background-size: cover;
+    background-position: center;
+    width: auto;
+    height: 310px;
+    position: relative;
+    padding: 0;
+}
+
+.section_1 h1{
+    background-color: #800000;
+    border-width: 5px;
+    border-radius: 20px;
+    padding: 20px 50px;
+}
+
+.banner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    height: 100%;
+}
+
+.section_2 img{
+    width: 197px;
+    height: 266px;
+    margin-left: 150px;
+}
+
+.section_2{
+    color: black;
+    background-color: #D9D9D9 !important;
+}
+
+.section_2 p{
+    font-family: IntroRust;
+    font-size: 20px;
+}
+.section-hole{
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.section_3 img{
+    width: 197px;
+    height: 266px;
+    margin-left: 150px;
+}
+
+.section_3{
+    color: black;
+    background-color: #D9D9D9 !important;
+}
+
+.section_3 p{
+    font-family: IntroRust;
+    font-size: 20px;
+}
+
+.section_4 img{
+    width: 197px;
+    height: 266px;
+    margin-left: 150px;
+}
+
+.section_4{
+    color: black;
+    background-color: #D9D9D9 !important;
+}
+
+.section_4 p{
+    font-family: IntroRust;
+    font-size: 20px;
+}
+
+.colours{
+    display: flex;
+    margin: 5px 0 10px;
+    gap: 10px;
+}
+
+.colour{
+    width: 20px;
+    height: 20px;
+    display: inline-block;
+    border-radius: 50%;
+}
+
+.colour.white{
+    background-color: white;
+}
+
+.colour.black{
+    background-color: black;
+}
+
+.colour.red{
+    background-color: red;
+}
+
+.colour.blue{
+    background-color: blue;
+}
+
+.sizes span{
+    margin-right: 10px;
+    padding: 5px 10px;
+    border: 1px solid #000;
+    border-radius: 100%;
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@keyframes appear{
+    from{
+        opacity: 0;
+        transform: translateX(-100px)
+
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+.scroll{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0 cover 40%;
+}
+
+.modal img{
+    width: 100%;
+}

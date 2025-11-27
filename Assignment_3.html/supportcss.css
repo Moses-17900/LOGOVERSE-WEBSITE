@@ -1,0 +1,95 @@
+
+.section_1 {
+    background-image: url(img/e68b4336caf9f5e59ca3413cc59a0b7b.jpg);
+    background-size: cover;
+    background-position: center;
+    width: auto;
+    height: 310px;
+    position: relative;
+    padding: 0;
+}
+
+.section_1 h1 {
+    background-color: #800000;
+    border-width: 5px;
+    border-radius: 20px;
+    padding: 20px 50px;
+}
+
+/* Contact Section */
+.contact-container {
+    display: flex;
+    background-color: black;
+    padding: 40px;
+    gap: 40px;
+    border-bottom: 5px solid #800000;
+}
+
+.form-container,
+.map-container {
+    background-color: #111;
+    padding: 20px;
+    flex: 1;
+}
+
+.form-container form input,
+.form-container form textarea {
+    width: 100%;
+    background: none;
+    border: none;
+    border-bottom: 1px solid white;
+    color: white;
+    margin-bottom: 15px;
+    padding: 10px 5px;
+}
+
+.form-container form textarea {
+    height: 100px;
+}
+
+.submit-button {
+    background-color: #800000;
+    color: white;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* Map and Address */
+.map-image img {
+    margin-bottom: 20px;
+}
+
+.address-info p {
+    color: white;
+    font-size: 14px;
+}
+
+.accordion-body{
+    padding: var(--bs-accordion-body-padding-y) var(--bs-accordion-body-padding-x);
+    color: white !important;
+}
+
+
+body .accordion-button:focus{
+    box-shadow: none;
+}
+
+a.btncolour{
+    background-color: #800000;
+    color: white;
+    box-shadow: unset;
+    text-decoration: none;
+    display: inline-block;
+}
+
+a.btncolour:hover{
+    background-color: rgb(138, 2, 2);
+    border-radius: 15px;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px red; 
+}
+
+
+

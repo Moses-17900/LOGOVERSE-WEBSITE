@@ -1,0 +1,63 @@
+section{
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.section_1{
+    background-image: url(IMG/515e4d140b00723ee58576e99b025163.jpg);
+    background-size: cover;
+    background-position: center;
+    width: auto;
+    height: 310px;
+    position: relative;
+    padding: 0;
+}
+
+.section_1 h1{
+    background-color: #800000;
+    border-width: 5px;
+    border-radius: 20px;
+    padding: 20px 50px;
+}
+
+.banner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    height: 100%;
+}
+
+.section_row img{
+    width: 255px;
+    height: 217px;
+    background-color: white;
+}
+
+.row_display{
+    display: flex;
+}
+
+.section_row p{
+    font-family: IntroRust;
+    font-size: 20px;
+    color: white;
+}
+
+@keyframes appear{
+    from{
+        opacity: 0;
+        scale: 0.5;
+
+    }
+    to{
+        opacity: 1;
+        scale: 1;
+    }
+}
+
+.scroll{
+    animation: appear linear;
+    animation-timeline: view();
+    animation-range: entry 0 cover 40%;
+}
